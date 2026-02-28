@@ -4599,7 +4599,7 @@ Start client:
 {Colors.GREEN}[08]{Colors.END} MITMf
 {Colors.GREEN}[09]{Colors.END} Responder
 {Colors.GREEN}[10]{Colors.END} SniffJoke
-{Colors.GREEN}[11]{Colors.END] netsniff-ng
+{Colors.GREEN}[11]{Colors.END} netsniff-ng
 {Colors.GREEN}[12]{Colors.END} tshark
 {Colors.GREEN}[13]{Colors.END} dsniff
 {Colors.GREEN}[14]{Colors.END} ferret
